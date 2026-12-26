@@ -1,10 +1,11 @@
-package main 
+package main
 
-import "fmt" 
+import "fmt"
 
-var p int = 3
-var q =& p
-func main()  {
-	fmt.Println(*q) // 3
-	fmt.Println(p) // 3
+func main() {
+	p := 1
+	q := &p
+	*q = 3
+	fmt.Println(*q)
+	fmt.Println(p)
 }
